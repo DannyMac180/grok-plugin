@@ -60,7 +60,8 @@ Next steps:
      On first use it will show a login link for your Grok subscription
      (or run \`grok-bridge login\` in a terminal ahead of time).
 
-Note: this requires grok-bridge on your PATH (npm install -g grok-bridge).
+Note: Codex needs grok-bridge on your PATH. If the command is not found, run:
+  npm install -g github:DannyMac180/grok-plugin
 `);
 }
 

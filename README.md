@@ -44,7 +44,7 @@ Then ask Codex to use `grok_delegate` / `grok_review` the same way (the bundled 
 <summary>Older Codex without plugin support? Register the MCP server manually.</summary>
 
 ```bash
-npm install -g grok-bridge     # or: git clone https://github.com/DannyMac180/grok-plugin && cd grok-plugin && npm install -g .
+npm install -g github:DannyMac180/grok-plugin
 grok-bridge install codex      # adds [mcp_servers.grok] to ~/.codex/config.toml (backs up first)
 codex
 ```
